@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Investments - Controller</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button class="navbar-icon-btn" id="mobile-menu-toggle">
+          <span class="icon">☰</span>
+        </button>
+        <div class="navbar-brand">
+          <span class="navbar-brand-icon">C</span>
+          <span>Controller</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button class="navbar-icon-btn" title="Settings">
+          <span class="icon">⚙</span>
+        </button>
+        <div class="navbar-avatar" title="User">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <a href="index.html" class="sidebar-item">
+            <span class="sidebar-icon">◉</span>
+            <span>Overview</span>
+          </a>
+          <a href="websites.html" class="sidebar-item">
+            <span class="sidebar-icon">🌐</span>
+            <span>Websites</span>
+          </a>
+          <a href="content.html" class="sidebar-item">
+            <span class="sidebar-icon">📄</span>
+            <span>Content</span>
+          </a>
+          <a href="investments.html" class="sidebar-item active">
+            <span class="sidebar-icon">💼</span>
+            <span>Investments</span>
+          </a>
+          <a href="ideas.html" class="sidebar-item">
+            <span class="sidebar-icon">💡</span>
+            <span>Ideas</span>
+            <span class="sidebar-badge">99</span>
+          </a>
+          <a href="users.html" class="sidebar-item">
+            <span class="sidebar-icon">👥</span>
+            <span>Users</span>
+          </a>
+          <a href="settings.html" class="sidebar-item">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-wrapper">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">Investments</h1>
+          <p class="page-subtitle">Track and manage investment opportunities</p>
+          <div class="page-actions">
+            <button class="btn btn-primary">
+              <span>+</span>
+              <span>Add Investment</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Technology</button>
+          <button class="filter-btn">Real Estate</button>
+          <button class="filter-btn">E-commerce</button>
+          <button class="filter-btn">Services</button>
+          <button class="filter-btn">Low Capital</button>
+          <button class="filter-btn">High Capital</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-4 mb-xl">
+          <div class="card stat-card">
+            <div class="stat-value">24</div>
+            <div class="stat-label">Total Tracked</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">12</div>
+            <div class="stat-label">Active</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">8</div>
+            <div class="stat-label">Under Review</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Completed</div>
+          </div>
+        </div>
+
+        <!-- Investment Cards Grid -->
+        <div class="grid grid-cols-3">
+
+          <!-- Investment 1 -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Tech Startup Accelerator</h3>
+              <p class="card-subtitle">Support early-stage tech companies</p>
+            </div>
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Category</div>
+                  <div style="font-weight: 500;">Technology</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Capital Range</div>
+                  <div style="font-weight: 500;">$50,000 - $200,000</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Expected ROI</div>
+                  <div style="font-weight: 500;">15-25% annually</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Risk Level</div>
+                  <div style="font-weight: 500;">Medium-High</div>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge badge-success">Active</span>
+              <button class="btn btn-ghost btn-sm">View Details</button>
+            </div>
+          </div>
+
+          <!-- Investment 2 -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Commercial Real Estate Fund</h3>
+              <p class="card-subtitle">Diversified property portfolio</p>
+            </div>
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Category</div>
+                  <div style="font-weight: 500;">Real Estate</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Capital Range</div>
+                  <div style="font-weight: 500;">$100,000 - $500,000</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Expected ROI</div>
+                  <div style="font-weight: 500;">8-12% annually</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Risk Level</div>
+                  <div style="font-weight: 500;">Medium</div>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge badge-success">Active</span>
+              <button class="btn btn-ghost btn-sm">View Details</button>
+            </div>
+          </div>
+
+          <!-- Investment 3 -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">E-commerce Marketplace</h3>
+              <p class="card-subtitle">Niche online retail platform</p>
+            </div>
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Category</div>
+                  <div style="font-weight: 500;">E-commerce</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Capital Range</div>
+                  <div style="font-weight: 500;">$25,000 - $100,000</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Expected ROI</div>
+                  <div style="font-weight: 500;">20-35% annually</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Risk Level</div>
+                  <div style="font-weight: 500;">High</div>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge badge-progress">Under Review</span>
+              <button class="btn btn-ghost btn-sm">View Details</button>
+            </div>
+          </div>
+
+          <!-- Investment 4 -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">SaaS Software Platform</h3>
+              <p class="card-subtitle">B2B subscription service</p>
+            </div>
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Category</div>
+                  <div style="font-weight: 500;">Technology</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Capital Range</div>
+                  <div style="font-weight: 500;">$75,000 - $250,000</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Expected ROI</div>
+                  <div style="font-weight: 500;">25-40% annually</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Risk Level</div>
+                  <div style="font-weight: 500;">Medium-High</div>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge badge-success">Active</span>
+              <button class="btn btn-ghost btn-sm">View Details</button>
+            </div>
+          </div>
+
+          <!-- Investment 5 -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Franchise Opportunity</h3>
+              <p class="card-subtitle">Established brand expansion</p>
+            </div>
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Category</div>
+                  <div style="font-weight: 500;">Services</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Capital Range</div>
+                  <div style="font-weight: 500;">$150,000 - $400,000</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Expected ROI</div>
+                  <div style="font-weight: 500;">12-18% annually</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Risk Level</div>
+                  <div style="font-weight: 500;">Low-Medium</div>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge badge-progress">Under Review</span>
+              <button class="btn btn-ghost btn-sm">View Details</button>
+            </div>
+          </div>
+
+          <!-- Investment 6 -->
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Mobile App Development</h3>
+              <p class="card-subtitle">Consumer productivity app</p>
+            </div>
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Category</div>
+                  <div style="font-weight: 500;">Technology</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Capital Range</div>
+                  <div style="font-weight: 500;">$30,000 - $80,000</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Expected ROI</div>
+                  <div style="font-weight: 500;">30-50% annually</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Risk Level</div>
+                  <div style="font-weight: 500;">High</div>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="badge badge-success">Active</span>
+              <button class="btn btn-ghost btn-sm">View Details</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Detail Panel Example -->
+        <div class="mt-xl">
+          <h2 class="card-title mb-lg">Investment Detail (Visual)</h2>
+          <div class="card">
+            <div class="card-header">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h3 class="card-title">Tech Startup Accelerator</h3>
+                  <p class="card-subtitle">Detailed investment overview</p>
+                </div>
+                <span class="badge badge-success">Active</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="grid grid-cols-2 gap-lg">
+                <div>
+                  <h4 style="font-weight: 600; margin-bottom: 1rem;">Overview</h4>
+                  <p style="color: var(--text-secondary); line-height: 1.6;">
+                    Support and invest in early-stage technology startups through a structured accelerator program.
+                    Provides mentorship, resources, and capital to promising tech ventures.
+                  </p>
+                </div>
+                <div>
+                  <h4 style="font-weight: 600; margin-bottom: 1rem;">Notes</h4>
+                  <ul style="color: var(--text-secondary); line-height: 1.8; padding-left: 1.5rem;">
+                    <li>Focus on B2B SaaS and AI companies</li>
+                    <li>3-month intensive program</li>
+                    <li>Portfolio of 12 companies</li>
+                    <li>Strong mentor network</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-lg">
+                <h4 style="font-weight: 600; margin-bottom: 0.5rem;">Tags</h4>
+                <div class="flex gap-sm">
+                  <span class="badge badge-draft">Technology</span>
+                  <span class="badge badge-draft">Startup</span>
+                  <span class="badge badge-draft">B2B</span>
+                  <span class="badge badge-draft">SaaS</span>
+                  <span class="badge badge-draft">AI</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-secondary btn-sm">Edit Details</button>
+              <button class="btn btn-secondary btn-sm">Export Report</button>
+              <button class="btn btn-ghost btn-sm">Archive</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

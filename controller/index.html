@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview - Controller</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button class="navbar-icon-btn" id="mobile-menu-toggle">
+          <span class="icon">☰</span>
+        </button>
+        <div class="navbar-brand">
+          <span class="navbar-brand-icon">C</span>
+          <span>Controller</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button class="navbar-icon-btn" title="Settings">
+          <span class="icon">⚙</span>
+        </button>
+        <div class="navbar-avatar" title="User">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <a href="index.html" class="sidebar-item active">
+            <span class="sidebar-icon">◉</span>
+            <span>Overview</span>
+          </a>
+          <a href="websites.html" class="sidebar-item">
+            <span class="sidebar-icon">🌐</span>
+            <span>Websites</span>
+          </a>
+          <a href="content.html" class="sidebar-item">
+            <span class="sidebar-icon">📄</span>
+            <span>Content</span>
+          </a>
+          <a href="investments.html" class="sidebar-item">
+            <span class="sidebar-icon">💼</span>
+            <span>Investments</span>
+          </a>
+          <a href="ideas.html" class="sidebar-item">
+            <span class="sidebar-icon">💡</span>
+            <span>Ideas</span>
+            <span class="sidebar-badge">99</span>
+          </a>
+          <a href="users.html" class="sidebar-item">
+            <span class="sidebar-icon">👥</span>
+            <span>Users</span>
+          </a>
+          <a href="settings.html" class="sidebar-item">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-wrapper">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">Overview</h1>
+          <p class="page-subtitle">Central dashboard for all your platforms and content</p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-4 mb-xl">
+          <div class="card stat-card">
+            <div class="stat-value">2</div>
+            <div class="stat-label">Total Websites</div>
+            <div class="stat-change positive">
+              <span>↑</span>
+              <span>Active</span>
+            </div>
+          </div>
+
+          <div class="card stat-card">
+            <div class="stat-value">12</div>
+            <div class="stat-label">Active Pages</div>
+            <div class="stat-change positive">
+              <span>↑</span>
+              <span>+3 this week</span>
+            </div>
+          </div>
+
+          <div class="card stat-card">
+            <div class="stat-value">48</div>
+            <div class="stat-label">Content Items</div>
+            <div class="stat-change">
+              <span>—</span>
+              <span>Stable</span>
+            </div>
+          </div>
+
+          <div class="card stat-card">
+            <div class="stat-value">99</div>
+            <div class="stat-label">Investment Ideas</div>
+            <div class="stat-change positive">
+              <span>↑</span>
+              <span>Published</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Status Section -->
+        <div class="mb-xl">
+          <h2 class="card-title mb-lg">Platform Status</h2>
+          <div class="grid grid-cols-2">
+
+            <!-- Website Status -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Websites</h3>
+                <p class="card-subtitle">Current deployment status</p>
+              </div>
+              <div class="card-body">
+                <div class="list">
+                  <div class="list-item">
+                    <div class="list-item-content">
+                      <div class="list-item-title">Imerhaba Consulting</div>
+                      <div class="list-item-meta">
+                        <span>Last updated: 2 hours ago</span>
+                      </div>
+                    </div>
+                    <span class="badge badge-success">Live</span>
+                  </div>
+                  <div class="list-item">
+                    <div class="list-item-content">
+                      <div class="list-item-title">99 Investment Ideas</div>
+                      <div class="list-item-meta">
+                        <span>Last updated: 5 hours ago</span>
+                      </div>
+                    </div>
+                    <span class="badge badge-draft">Draft</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Content Status -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Content Pipeline</h3>
+                <p class="card-subtitle">Editorial workflow</p>
+              </div>
+              <div class="card-body">
+                <div class="list">
+                  <div class="list-item">
+                    <div class="list-item-content">
+                      <div class="list-item-title">Ready to Publish</div>
+                      <div class="list-item-meta">
+                        <span>8 items</span>
+                      </div>
+                    </div>
+                    <span class="badge badge-success">Ready</span>
+                  </div>
+                  <div class="list-item">
+                    <div class="list-item-content">
+                      <div class="list-item-title">In Progress</div>
+                      <div class="list-item-meta">
+                        <span>15 items</span>
+                      </div>
+                    </div>
+                    <span class="badge badge-progress">Working</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div>
+          <h2 class="card-title mb-lg">Recent Activity</h2>
+          <div class="card">
+            <div class="list">
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">New investment idea added: Tech Startup Accelerator</div>
+                  <div class="list-item-meta">
+                    <span>⏱ 1 hour ago</span>
+                    <span>💼 Investments</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Content updated: About Us page</div>
+                  <div class="list-item-meta">
+                    <span>⏱ 3 hours ago</span>
+                    <span>📄 Content</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Website published: Imerhaba Consulting</div>
+                  <div class="list-item-meta">
+                    <span>⏱ 5 hours ago</span>
+                    <span>🌐 Websites</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">12 new ideas imported from collection</div>
+                  <div class="list-item-meta">
+                    <span>⏱ 1 day ago</span>
+                    <span>💡 Ideas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

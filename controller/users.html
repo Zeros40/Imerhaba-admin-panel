@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users - Controller</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button class="navbar-icon-btn" id="mobile-menu-toggle">
+          <span class="icon">☰</span>
+        </button>
+        <div class="navbar-brand">
+          <span class="navbar-brand-icon">C</span>
+          <span>Controller</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button class="navbar-icon-btn" title="Settings">
+          <span class="icon">⚙</span>
+        </button>
+        <div class="navbar-avatar" title="User">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <a href="index.html" class="sidebar-item">
+            <span class="sidebar-icon">◉</span>
+            <span>Overview</span>
+          </a>
+          <a href="websites.html" class="sidebar-item">
+            <span class="sidebar-icon">🌐</span>
+            <span>Websites</span>
+          </a>
+          <a href="content.html" class="sidebar-item">
+            <span class="sidebar-icon">📄</span>
+            <span>Content</span>
+          </a>
+          <a href="investments.html" class="sidebar-item">
+            <span class="sidebar-icon">💼</span>
+            <span>Investments</span>
+          </a>
+          <a href="ideas.html" class="sidebar-item">
+            <span class="sidebar-icon">💡</span>
+            <span>Ideas</span>
+            <span class="sidebar-badge">99</span>
+          </a>
+          <a href="users.html" class="sidebar-item active">
+            <span class="sidebar-icon">👥</span>
+            <span>Users</span>
+          </a>
+          <a href="settings.html" class="sidebar-item">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-wrapper">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">Users</h1>
+          <p class="page-subtitle">Visual-only user management interface</p>
+          <div class="page-actions">
+            <button class="btn btn-primary">
+              <span>+</span>
+              <span>Add User</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-4 mb-xl">
+          <div class="card stat-card">
+            <div class="stat-value">8</div>
+            <div class="stat-label">Total Users</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">5</div>
+            <div class="stat-label">Active</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">2</div>
+            <div class="stat-label">Admins</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">1</div>
+            <div class="stat-label">Pending</div>
+          </div>
+        </div>
+
+        <!-- Users List -->
+        <div class="card">
+          <div class="list">
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #8b5cf6); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  JD
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">John Doe</div>
+                  <div class="list-item-meta">
+                    <span>john.doe@example.com</span>
+                    <span>•</span>
+                    <span>Last login: 2 hours ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Admin</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #f59e0b, #f97316); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  SM
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">Sarah Miller</div>
+                  <div class="list-item-meta">
+                    <span>sarah.m@example.com</span>
+                    <span>•</span>
+                    <span>Last login: 5 hours ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Admin</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #10b981, #34d399); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  MJ
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">Michael Johnson</div>
+                  <div class="list-item-meta">
+                    <span>michael.j@example.com</span>
+                    <span>•</span>
+                    <span>Last login: 1 day ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-draft">Editor</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #ec4899, #f472b6); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  EC
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">Emily Chen</div>
+                  <div class="list-item-meta">
+                    <span>emily.c@example.com</span>
+                    <span>•</span>
+                    <span>Last login: 2 days ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-draft">Editor</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #3b82f6, #60a5fa); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  RP
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">Robert Park</div>
+                  <div class="list-item-meta">
+                    <span>robert.p@example.com</span>
+                    <span>•</span>
+                    <span>Last login: 3 days ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-draft">Viewer</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #8b5cf6, #a78bfa); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  LW
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">Lisa Wang</div>
+                  <div class="list-item-meta">
+                    <span>lisa.w@example.com</span>
+                    <span>•</span>
+                    <span>Last login: 1 week ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-draft">Editor</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #ef4444, #f87171); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  DT
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">David Taylor</div>
+                  <div class="list-item-meta">
+                    <span>david.t@example.com</span>
+                    <span>•</span>
+                    <span>Last login: 1 week ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-draft">Viewer</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="flex items-center gap-md" style="flex: 1;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #06b6d4, #22d3ee); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                  AK
+                </div>
+                <div class="list-item-content">
+                  <div class="list-item-title">Anna Kim</div>
+                  <div class="list-item-meta">
+                    <span>anna.k@example.com</span>
+                    <span>•</span>
+                    <span>Invited 2 days ago</span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-warning">Pending</span>
+                <button class="btn btn-ghost btn-sm">Resend Invite</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Role Management (Visual) -->
+        <div class="mt-xl">
+          <h2 class="card-title mb-lg">Roles & Permissions</h2>
+          <div class="grid grid-cols-3">
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Admin</h3>
+                <p class="card-subtitle">Full system access</p>
+              </div>
+              <div class="card-body">
+                <div style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6;">
+                  • Manage all content<br>
+                  • User management<br>
+                  • Settings & configuration<br>
+                  • Full permissions
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="badge badge-success">2 users</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Editor</h3>
+                <p class="card-subtitle">Content management</p>
+              </div>
+              <div class="card-body">
+                <div style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6;">
+                  • Create & edit content<br>
+                  • Publish changes<br>
+                  • View analytics<br>
+                  • Limited settings
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="badge badge-draft">3 users</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Viewer</h3>
+                <p class="card-subtitle">Read-only access</p>
+              </div>
+              <div class="card-body">
+                <div style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6;">
+                  • View all content<br>
+                  • View analytics<br>
+                  • Export reports<br>
+                  • No edit permissions
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="badge badge-draft">2 users</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

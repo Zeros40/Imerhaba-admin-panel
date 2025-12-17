@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Content - Controller</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button class="navbar-icon-btn" id="mobile-menu-toggle">
+          <span class="icon">☰</span>
+        </button>
+        <div class="navbar-brand">
+          <span class="navbar-brand-icon">C</span>
+          <span>Controller</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button class="navbar-icon-btn" title="Settings">
+          <span class="icon">⚙</span>
+        </button>
+        <div class="navbar-avatar" title="User">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <a href="index.html" class="sidebar-item">
+            <span class="sidebar-icon">◉</span>
+            <span>Overview</span>
+          </a>
+          <a href="websites.html" class="sidebar-item">
+            <span class="sidebar-icon">🌐</span>
+            <span>Websites</span>
+          </a>
+          <a href="content.html" class="sidebar-item active">
+            <span class="sidebar-icon">📄</span>
+            <span>Content</span>
+          </a>
+          <a href="investments.html" class="sidebar-item">
+            <span class="sidebar-icon">💼</span>
+            <span>Investments</span>
+          </a>
+          <a href="ideas.html" class="sidebar-item">
+            <span class="sidebar-icon">💡</span>
+            <span>Ideas</span>
+            <span class="sidebar-badge">99</span>
+          </a>
+          <a href="users.html" class="sidebar-item">
+            <span class="sidebar-icon">👥</span>
+            <span>Users</span>
+          </a>
+          <a href="settings.html" class="sidebar-item">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-wrapper">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">Content</h1>
+          <p class="page-subtitle">Manage pages, articles, and static content</p>
+          <div class="page-actions">
+            <button class="btn btn-primary">
+              <span>+</span>
+              <span>Create Content</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Content Type Filters -->
+        <div class="filters">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Pages</button>
+          <button class="filter-btn">Articles</button>
+          <button class="filter-btn">Static</button>
+          <button class="filter-btn">Ready</button>
+          <button class="filter-btn">In Progress</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-4 mb-xl">
+          <div class="card stat-card">
+            <div class="stat-value">48</div>
+            <div class="stat-label">Total Items</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">20</div>
+            <div class="stat-label">Pages</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">18</div>
+            <div class="stat-label">Articles</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">10</div>
+            <div class="stat-label">Static Content</div>
+          </div>
+        </div>
+
+        <!-- Pages Section -->
+        <div class="mb-xl">
+          <h2 class="card-title mb-lg">Pages</h2>
+          <div class="card">
+            <div class="list">
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Homepage</div>
+                  <div class="list-item-meta">
+                    <span>Type: Landing Page</span>
+                    <span>•</span>
+                    <span>Updated: 2 hours ago</span>
+                    <span>•</span>
+                    <span>🌐 Imerhaba Consulting</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Live</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">About Us</div>
+                  <div class="list-item-meta">
+                    <span>Type: Company Page</span>
+                    <span>•</span>
+                    <span>Updated: 3 hours ago</span>
+                    <span>•</span>
+                    <span>🌐 Imerhaba Consulting</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Live</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Services</div>
+                  <div class="list-item-meta">
+                    <span>Type: Service Page</span>
+                    <span>•</span>
+                    <span>Updated: 1 day ago</span>
+                    <span>•</span>
+                    <span>🌐 Imerhaba Consulting</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Live</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Browse Ideas</div>
+                  <div class="list-item-meta">
+                    <span>Type: Directory Page</span>
+                    <span>•</span>
+                    <span>Updated: 5 hours ago</span>
+                    <span>•</span>
+                    <span>💡 99 Investment Ideas</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-draft">Draft</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Contact</div>
+                  <div class="list-item-meta">
+                    <span>Type: Contact Page</span>
+                    <span>•</span>
+                    <span>Updated: 1 day ago</span>
+                    <span>•</span>
+                    <span>🌐 Imerhaba Consulting</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Live</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Articles/Blog Section -->
+        <div class="mb-xl">
+          <h2 class="card-title mb-lg">Articles & Blog Posts</h2>
+          <div class="card">
+            <div class="list">
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">10 Investment Strategies for 2024</div>
+                  <div class="list-item-meta">
+                    <span>Type: Article</span>
+                    <span>•</span>
+                    <span>Updated: 1 day ago</span>
+                    <span>•</span>
+                    <span>💡 99 Investment Ideas</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Ready</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Understanding Digital Transformation</div>
+                  <div class="list-item-meta">
+                    <span>Type: Blog Post</span>
+                    <span>•</span>
+                    <span>Updated: 2 days ago</span>
+                    <span>•</span>
+                    <span>🌐 Imerhaba Consulting</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-progress">In Progress</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Case Study: Tech Startup Success</div>
+                  <div class="list-item-meta">
+                    <span>Type: Case Study</span>
+                    <span>•</span>
+                    <span>Updated: 3 days ago</span>
+                    <span>•</span>
+                    <span>🌐 Imerhaba Consulting</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Ready</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Static Content Section -->
+        <div>
+          <h2 class="card-title mb-lg">Static Content</h2>
+          <div class="card">
+            <div class="list">
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Footer Content</div>
+                  <div class="list-item-meta">
+                    <span>Type: Component</span>
+                    <span>•</span>
+                    <span>Updated: 1 week ago</span>
+                    <span>•</span>
+                    <span>Global</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Active</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Privacy Policy</div>
+                  <div class="list-item-meta">
+                    <span>Type: Legal</span>
+                    <span>•</span>
+                    <span>Updated: 2 weeks ago</span>
+                    <span>•</span>
+                    <span>Global</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Active</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Terms of Service</div>
+                  <div class="list-item-meta">
+                    <span>Type: Legal</span>
+                    <span>•</span>
+                    <span>Updated: 2 weeks ago</span>
+                    <span>•</span>
+                    <span>Global</span>
+                  </div>
+                </div>
+                <div class="list-item-actions">
+                  <span class="badge badge-success">Active</span>
+                  <button class="btn btn-ghost btn-sm">✎ Edit</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - Controller</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button class="navbar-icon-btn" id="mobile-menu-toggle">
+          <span class="icon">☰</span>
+        </button>
+        <div class="navbar-brand">
+          <span class="navbar-brand-icon">C</span>
+          <span>Controller</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button class="navbar-icon-btn" title="Settings">
+          <span class="icon">⚙</span>
+        </button>
+        <div class="navbar-avatar" title="User">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <a href="index.html" class="sidebar-item">
+            <span class="sidebar-icon">◉</span>
+            <span>Overview</span>
+          </a>
+          <a href="websites.html" class="sidebar-item">
+            <span class="sidebar-icon">🌐</span>
+            <span>Websites</span>
+          </a>
+          <a href="content.html" class="sidebar-item">
+            <span class="sidebar-icon">📄</span>
+            <span>Content</span>
+          </a>
+          <a href="investments.html" class="sidebar-item">
+            <span class="sidebar-icon">💼</span>
+            <span>Investments</span>
+          </a>
+          <a href="ideas.html" class="sidebar-item">
+            <span class="sidebar-icon">💡</span>
+            <span>Ideas</span>
+            <span class="sidebar-badge">99</span>
+          </a>
+          <a href="users.html" class="sidebar-item">
+            <span class="sidebar-icon">👥</span>
+            <span>Users</span>
+          </a>
+          <a href="settings.html" class="sidebar-item active">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-wrapper">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">Settings</h1>
+          <p class="page-subtitle">Configure platform preferences and branding</p>
+        </div>
+
+        <!-- Brand Presets -->
+        <div class="mb-xl">
+          <h2 class="card-title mb-lg">Brand Presets</h2>
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Color Schemes</h3>
+              <p class="card-subtitle">Visual tokens for consistent branding</p>
+            </div>
+            <div class="card-body">
+              <div class="grid grid-cols-2 gap-lg">
+
+                <!-- Primary Colors -->
+                <div>
+                  <h4 style="font-weight: 600; margin-bottom: 1rem; font-size: 0.875rem; color: var(--text-secondary);">Primary Colors</h4>
+                  <div class="flex flex-col gap-md">
+                    <div class="flex items-center gap-md">
+                      <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background-color: #4f46e5; border: 1px solid var(--border-light);"></div>
+                      <div>
+                        <div style="font-weight: 500; font-size: 0.875rem;">Primary Blue</div>
+                        <div style="color: var(--text-secondary); font-size: 0.75rem;">#4f46e5</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-md">
+                      <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background-color: #1a1a1a; border: 1px solid var(--border-light);"></div>
+                      <div>
+                        <div style="font-weight: 500; font-size: 0.875rem;">Text Primary</div>
+                        <div style="color: var(--text-secondary); font-size: 0.75rem;">#1a1a1a</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-md">
+                      <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background-color: #ffffff; border: 1px solid var(--border-light);"></div>
+                      <div>
+                        <div style="font-weight: 500; font-size: 0.875rem;">Background</div>
+                        <div style="color: var(--text-secondary); font-size: 0.75rem;">#ffffff</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Status Colors -->
+                <div>
+                  <h4 style="font-weight: 600; margin-bottom: 1rem; font-size: 0.875rem; color: var(--text-secondary);">Status Colors</h4>
+                  <div class="flex flex-col gap-md">
+                    <div class="flex items-center gap-md">
+                      <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background-color: #10b981; border: 1px solid var(--border-light);"></div>
+                      <div>
+                        <div style="font-weight: 500; font-size: 0.875rem;">Success Green</div>
+                        <div style="color: var(--text-secondary); font-size: 0.75rem;">#10b981</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-md">
+                      <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background-color: #f59e0b; border: 1px solid var(--border-light);"></div>
+                      <div>
+                        <div style="font-weight: 500; font-size: 0.875rem;">Warning Orange</div>
+                        <div style="color: var(--text-secondary); font-size: 0.75rem;">#f59e0b</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-md">
+                      <div style="width: 48px; height: 48px; border-radius: var(--radius-md); background-color: #6b7280; border: 1px solid var(--border-light);"></div>
+                      <div>
+                        <div style="font-weight: 500; font-size: 0.875rem;">Draft Gray</div>
+                        <div style="color: var(--text-secondary); font-size: 0.75rem;">#6b7280</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-secondary btn-sm">Edit Colors</button>
+              <button class="btn btn-ghost btn-sm">Reset to Default</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typography -->
+        <div class="mb-xl">
+          <h2 class="card-title mb-lg">Typography</h2>
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Font Presets</h3>
+              <p class="card-subtitle">System and custom fonts</p>
+            </div>
+            <div class="card-body">
+              <div class="flex flex-col gap-lg">
+                <div>
+                  <div style="font-weight: 600; margin-bottom: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">Primary Font Family</div>
+                  <div style="font-size: 1.5rem; font-weight: 600;">System Sans-Serif</div>
+                  <div style="color: var(--text-secondary); font-size: 0.875rem; margin-top: 0.25rem;">
+                    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif
+                  </div>
+                </div>
+                <div>
+                  <div style="font-weight: 600; margin-bottom: 0.5rem; font-size: 0.875rem; color: var(--text-secondary);">Font Sizes</div>
+                  <div class="flex flex-col gap-sm">
+                    <div style="font-size: 2rem; font-weight: 700;">Heading 1 - 2rem (32px)</div>
+                    <div style="font-size: 1.5rem; font-weight: 600;">Heading 2 - 1.5rem (24px)</div>
+                    <div style="font-size: 1.125rem; font-weight: 600;">Heading 3 - 1.125rem (18px)</div>
+                    <div style="font-size: 1rem;">Body - 1rem (16px)</div>
+                    <div style="font-size: 0.875rem; color: var(--text-secondary);">Small - 0.875rem (14px)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-secondary btn-sm">Customize Fonts</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Language Settings -->
+        <div class="mb-xl">
+          <h2 class="card-title mb-lg">Language & Localization</h2>
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Interface Language</h3>
+              <p class="card-subtitle">UI-only language toggle</p>
+            </div>
+            <div class="card-body">
+              <div class="filters">
+                <button class="filter-btn active">English (EN)</button>
+                <button class="filter-btn">العربية (AR)</button>
+                <button class="filter-btn">Bosanski (BS)</button>
+              </div>
+              <div style="margin-top: 1rem; padding: 1rem; background-color: var(--bg-tertiary); border-radius: var(--radius-md);">
+                <div style="font-size: 0.875rem; color: var(--text-secondary);">
+                  <strong>Note:</strong> Language selection is visual only. No translation logic is implemented.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Platform Preferences -->
+        <div class="mb-xl">
+          <h2 class="card-title mb-lg">Platform Preferences</h2>
+          <div class="grid grid-cols-2">
+
+            <!-- General Settings -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">General</h3>
+                <p class="card-subtitle">Basic platform settings</p>
+              </div>
+              <div class="card-body">
+                <div class="flex flex-col gap-md">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div style="font-weight: 500; font-size: 0.875rem;">Dark Mode</div>
+                      <div style="color: var(--text-secondary); font-size: 0.75rem;">Toggle dark theme</div>
+                    </div>
+                    <button class="btn btn-ghost btn-sm">Off</button>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div style="font-weight: 500; font-size: 0.875rem;">Compact View</div>
+                      <div style="color: var(--text-secondary); font-size: 0.75rem;">Reduce spacing</div>
+                    </div>
+                    <button class="btn btn-ghost btn-sm">Off</button>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div style="font-weight: 500; font-size: 0.875rem;">Sidebar Collapsed</div>
+                      <div style="color: var(--text-secondary); font-size: 0.75rem;">Auto-collapse sidebar</div>
+                    </div>
+                    <button class="btn btn-ghost btn-sm">Off</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Display Settings -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Display</h3>
+                <p class="card-subtitle">Visual preferences</p>
+              </div>
+              <div class="card-body">
+                <div class="flex flex-col gap-md">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div style="font-weight: 500; font-size: 0.875rem;">Show Animations</div>
+                      <div style="color: var(--text-secondary); font-size: 0.75rem;">Enable transitions</div>
+                    </div>
+                    <button class="btn btn-ghost btn-sm">On</button>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div style="font-weight: 500; font-size: 0.875rem;">Card Shadows</div>
+                      <div style="color: var(--text-secondary); font-size: 0.75rem;">Show card elevation</div>
+                    </div>
+                    <button class="btn btn-ghost btn-sm">On</button>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <div style="font-weight: 500; font-size: 0.875rem;">Rounded Corners</div>
+                      <div style="color: var(--text-secondary); font-size: 0.75rem;">Border radius style</div>
+                    </div>
+                    <button class="btn btn-ghost btn-sm">Medium</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Export & Backup -->
+        <div>
+          <h2 class="card-title mb-lg">Export & Backup</h2>
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Configuration Export</h3>
+              <p class="card-subtitle">Download platform settings</p>
+            </div>
+            <div class="card-body">
+              <p style="color: var(--text-secondary); line-height: 1.6;">
+                Export your controller configuration, brand presets, and preferences as a JSON file.
+                This allows you to rebuild the dashboard anywhere or backup your settings.
+              </p>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-primary btn-sm">
+                <span>⬇</span>
+                <span>Export Settings</span>
+              </button>
+              <button class="btn btn-secondary btn-sm">
+                <span>⬆</span>
+                <span>Import Settings</span>
+              </button>
+              <button class="btn btn-ghost btn-sm">Reset All</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

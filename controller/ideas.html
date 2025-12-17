@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>99 Ideas - Controller</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button class="navbar-icon-btn" id="mobile-menu-toggle">
+          <span class="icon">☰</span>
+        </button>
+        <div class="navbar-brand">
+          <span class="navbar-brand-icon">C</span>
+          <span>Controller</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button class="navbar-icon-btn" title="Settings">
+          <span class="icon">⚙</span>
+        </button>
+        <div class="navbar-avatar" title="User">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <a href="index.html" class="sidebar-item">
+            <span class="sidebar-icon">◉</span>
+            <span>Overview</span>
+          </a>
+          <a href="websites.html" class="sidebar-item">
+            <span class="sidebar-icon">🌐</span>
+            <span>Websites</span>
+          </a>
+          <a href="content.html" class="sidebar-item">
+            <span class="sidebar-icon">📄</span>
+            <span>Content</span>
+          </a>
+          <a href="investments.html" class="sidebar-item">
+            <span class="sidebar-icon">💼</span>
+            <span>Investments</span>
+          </a>
+          <a href="ideas.html" class="sidebar-item active">
+            <span class="sidebar-icon">💡</span>
+            <span>Ideas</span>
+            <span class="sidebar-badge">99</span>
+          </a>
+          <a href="users.html" class="sidebar-item">
+            <span class="sidebar-icon">👥</span>
+            <span>Users</span>
+          </a>
+          <a href="settings.html" class="sidebar-item">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-wrapper">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">99 Investment Ideas</h1>
+          <p class="page-subtitle">Browse and manage all investment idea entries</p>
+          <div class="page-actions">
+            <button class="btn btn-secondary">
+              <span>⬇</span>
+              <span>Import Ideas</span>
+            </button>
+            <button class="btn btn-primary">
+              <span>+</span>
+              <span>Add Idea</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Technology</button>
+          <button class="filter-btn">Real Estate</button>
+          <button class="filter-btn">E-commerce</button>
+          <button class="filter-btn">Services</button>
+          <button class="filter-btn">Low Capital</button>
+          <button class="filter-btn">Medium Capital</button>
+          <button class="filter-btn">High Capital</button>
+          <button class="filter-btn">Low Risk</button>
+          <button class="filter-btn">Quick Launch</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-4 mb-xl">
+          <div class="card stat-card">
+            <div class="stat-value">99</div>
+            <div class="stat-label">Total Ideas</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">67</div>
+            <div class="stat-label">Published</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">24</div>
+            <div class="stat-label">Low Capital</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">12</div>
+            <div class="stat-label">Quick Launch</div>
+          </div>
+        </div>
+
+        <!-- Ideas List -->
+        <div class="card">
+          <div class="list">
+
+            <!-- Idea 1 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Digital Marketing Agency for Local Businesses</div>
+                <div class="list-item-meta">
+                  <span>Category: Services</span>
+                  <span>•</span>
+                  <span>Capital: $10,000 - $30,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 2-3 months</span>
+                  <span>•</span>
+                  <span>Risk: Low</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 2 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">AI-Powered Content Creation Platform</div>
+                <div class="list-item-meta">
+                  <span>Category: Technology</span>
+                  <span>•</span>
+                  <span>Capital: $50,000 - $150,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 6-12 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium-High</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 3 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Vacation Rental Property Management</div>
+                <div class="list-item-meta">
+                  <span>Category: Real Estate</span>
+                  <span>•</span>
+                  <span>Capital: $75,000 - $200,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 3-6 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 4 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Niche E-commerce Store (Sustainable Products)</div>
+                <div class="list-item-meta">
+                  <span>Category: E-commerce</span>
+                  <span>•</span>
+                  <span>Capital: $15,000 - $40,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 1-2 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 5 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Mobile App for Personal Finance Tracking</div>
+                <div class="list-item-meta">
+                  <span>Category: Technology</span>
+                  <span>•</span>
+                  <span>Capital: $30,000 - $80,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 4-6 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium-High</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 6 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Coffee Shop Franchise</div>
+                <div class="list-item-meta">
+                  <span>Category: Services</span>
+                  <span>•</span>
+                  <span>Capital: $100,000 - $300,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 6-9 months</span>
+                  <span>•</span>
+                  <span>Risk: Low-Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 7 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Online Course Platform for Professionals</div>
+                <div class="list-item-meta">
+                  <span>Category: Technology</span>
+                  <span>•</span>
+                  <span>Capital: $20,000 - $60,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 3-5 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 8 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Co-working Space in Emerging Market</div>
+                <div class="list-item-meta">
+                  <span>Category: Real Estate</span>
+                  <span>•</span>
+                  <span>Capital: $150,000 - $400,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 6-12 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-draft">Draft</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 9 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Subscription Box Service (Specialty Foods)</div>
+                <div class="list-item-meta">
+                  <span>Category: E-commerce</span>
+                  <span>•</span>
+                  <span>Capital: $25,000 - $70,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 2-4 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 10 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Freelance Marketplace for Designers</div>
+                <div class="list-item-meta">
+                  <span>Category: Technology</span>
+                  <span>•</span>
+                  <span>Capital: $40,000 - $100,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 4-8 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium-High</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 11 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Social Media Management Tool</div>
+                <div class="list-item-meta">
+                  <span>Category: Technology</span>
+                  <span>•</span>
+                  <span>Capital: $35,000 - $90,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 5-8 months</span>
+                  <span>•</span>
+                  <span>Risk: Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-draft">Draft</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+            <!-- Idea 12 -->
+            <div class="list-item">
+              <div class="list-item-content">
+                <div class="list-item-title">Health & Wellness Coaching Platform</div>
+                <div class="list-item-meta">
+                  <span>Category: Services</span>
+                  <span>•</span>
+                  <span>Capital: $15,000 - $45,000</span>
+                  <span>•</span>
+                  <span>Time to Launch: 2-4 months</span>
+                  <span>•</span>
+                  <span>Risk: Low-Medium</span>
+                </div>
+              </div>
+              <div class="list-item-actions">
+                <span class="badge badge-success">Published</span>
+                <button class="btn btn-ghost btn-sm">✎ Edit</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Pagination (Visual) -->
+        <div class="mt-lg flex items-center justify-between">
+          <div style="color: var(--text-secondary); font-size: 0.875rem;">
+            Showing 12 of 99 ideas
+          </div>
+          <div class="flex gap-sm">
+            <button class="btn btn-secondary btn-sm">← Previous</button>
+            <button class="btn btn-secondary btn-sm active">1</button>
+            <button class="btn btn-ghost btn-sm">2</button>
+            <button class="btn btn-ghost btn-sm">3</button>
+            <button class="btn btn-ghost btn-sm">...</button>
+            <button class="btn btn-ghost btn-sm">9</button>
+            <button class="btn btn-secondary btn-sm">Next →</button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

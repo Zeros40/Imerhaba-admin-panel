@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Websites - Controller</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <button class="navbar-icon-btn" id="mobile-menu-toggle">
+          <span class="icon">☰</span>
+        </button>
+        <div class="navbar-brand">
+          <span class="navbar-brand-icon">C</span>
+          <span>Controller</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button class="navbar-icon-btn" title="Settings">
+          <span class="icon">⚙</span>
+        </button>
+        <div class="navbar-avatar" title="User">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <a href="index.html" class="sidebar-item">
+            <span class="sidebar-icon">◉</span>
+            <span>Overview</span>
+          </a>
+          <a href="websites.html" class="sidebar-item active">
+            <span class="sidebar-icon">🌐</span>
+            <span>Websites</span>
+          </a>
+          <a href="content.html" class="sidebar-item">
+            <span class="sidebar-icon">📄</span>
+            <span>Content</span>
+          </a>
+          <a href="investments.html" class="sidebar-item">
+            <span class="sidebar-icon">💼</span>
+            <span>Investments</span>
+          </a>
+          <a href="ideas.html" class="sidebar-item">
+            <span class="sidebar-icon">💡</span>
+            <span>Ideas</span>
+            <span class="sidebar-badge">99</span>
+          </a>
+          <a href="users.html" class="sidebar-item">
+            <span class="sidebar-icon">👥</span>
+            <span>Users</span>
+          </a>
+          <a href="settings.html" class="sidebar-item">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-wrapper">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">Websites</h1>
+          <p class="page-subtitle">Manage and monitor all your web properties</p>
+          <div class="page-actions">
+            <button class="btn btn-primary">
+              <span>+</span>
+              <span>Add Website</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-4 mb-xl">
+          <div class="card stat-card">
+            <div class="stat-value">2</div>
+            <div class="stat-label">Total Websites</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">1</div>
+            <div class="stat-label">Live</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">1</div>
+            <div class="stat-label">Draft</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value">0</div>
+            <div class="stat-label">Issues</div>
+          </div>
+        </div>
+
+        <!-- Websites Grid -->
+        <div class="grid grid-cols-2">
+
+          <!-- Imerhaba Consulting -->
+          <div class="card">
+            <div class="card-header">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h3 class="card-title">Imerhaba Consulting</h3>
+                  <p class="card-subtitle">imerhaba.com</p>
+                </div>
+                <span class="badge badge-success">Live</span>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Status</div>
+                  <div style="font-weight: 500;">Published & Active</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Last Updated</div>
+                  <div style="font-weight: 500;">2 hours ago</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Pages</div>
+                  <div style="font-weight: 500;">8 pages</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Theme</div>
+                  <div style="font-weight: 500;">Professional Dark</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <button class="btn btn-secondary btn-sm">
+                <span>👁</span>
+                <span>View</span>
+              </button>
+              <button class="btn btn-secondary btn-sm">
+                <span>✎</span>
+                <span>Edit Design</span>
+              </button>
+              <button class="btn btn-ghost btn-sm">
+                <span>⚙</span>
+                <span>Settings</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 99 Investment Ideas -->
+          <div class="card">
+            <div class="card-header">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h3 class="card-title">99 Investment Ideas</h3>
+                  <p class="card-subtitle">99ideas.io</p>
+                </div>
+                <span class="badge badge-draft">Draft</span>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="flex flex-col gap-md">
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Status</div>
+                  <div style="font-weight: 500;">In Development</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Last Updated</div>
+                  <div style="font-weight: 500;">5 hours ago</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Pages</div>
+                  <div style="font-weight: 500;">4 pages</div>
+                </div>
+                <div>
+                  <div class="text-secondary" style="font-size: 0.875rem; margin-bottom: 0.25rem;">Theme</div>
+                  <div style="font-weight: 500;">Calm SaaS Light</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <button class="btn btn-secondary btn-sm">
+                <span>👁</span>
+                <span>Preview</span>
+              </button>
+              <button class="btn btn-secondary btn-sm">
+                <span>✎</span>
+                <span>Edit Design</span>
+              </button>
+              <button class="btn btn-primary btn-sm">
+                <span>🚀</span>
+                <span>Publish</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Website Details Section -->
+        <div class="mt-xl">
+          <h2 class="card-title mb-lg">Quick Actions</h2>
+          <div class="grid grid-cols-3">
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Deploy Changes</h3>
+                <p class="card-subtitle">Push updates to live sites</p>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-secondary btn-sm">Deploy All</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Backup & Export</h3>
+                <p class="card-subtitle">Download site configurations</p>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-secondary btn-sm">Export Config</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Analytics</h3>
+                <p class="card-subtitle">View traffic & performance</p>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-secondary btn-sm">View Reports</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Recent Changes -->
+        <div class="mt-xl">
+          <h2 class="card-title mb-lg">Recent Changes</h2>
+          <div class="card">
+            <div class="list">
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Imerhaba Consulting: Updated homepage hero section</div>
+                  <div class="list-item-meta">
+                    <span>⏱ 2 hours ago</span>
+                    <span>🌐 Live Site</span>
+                  </div>
+                </div>
+                <span class="badge badge-success">Published</span>
+              </div>
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">99 Ideas: Added investment category filters</div>
+                  <div class="list-item-meta">
+                    <span>⏱ 5 hours ago</span>
+                    <span>🌐 Draft</span>
+                  </div>
+                </div>
+                <span class="badge badge-draft">Draft</span>
+              </div>
+              <div class="list-item">
+                <div class="list-item-content">
+                  <div class="list-item-title">Imerhaba Consulting: New contact form added</div>
+                  <div class="list-item-meta">
+                    <span>⏱ 1 day ago</span>
+                    <span>🌐 Live Site</span>
+                  </div>
+                </div>
+                <span class="badge badge-success">Published</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
